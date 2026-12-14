@@ -1,0 +1,10 @@
+{
+  "description": "스킨푸드 고객이 5가지 질문으로 피부 타입을 진단하고, 맞춤형 피부 관리 레시피를 추천받는 모바일 콘텐츠입니다.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

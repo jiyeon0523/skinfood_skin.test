@@ -1,0 +1,22 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Messages" filter="url(#filter0_d_0_103)">
+<rect id="Rectangle 3" x="11" y="7" width="52" height="52" rx="15" fill="url(#paint0_linear_0_103)"/>
+<path id="Union" d="M36.5381 17C46.2243 17 54.0771 23.4665 54.0771 31.4434C54.0771 39.4202 46.2243 45.8867 36.5381 45.8867C34.8267 45.8867 33.173 45.6831 31.6094 45.3066C30.1026 46.7154 28.7629 47.5433 26.915 48.0693C26.0033 48.3289 25.397 47.1861 25.8828 46.3721C26.4459 45.4285 26.7395 44.5058 26.8506 43.4834C22.1195 40.8966 19 36.4706 19 31.4434C19 23.4666 26.852 17.0001 36.5381 17Z" fill="white"/>
+</g>
+<defs>
+<filter id="filter0_d_0_103" x="0" y="0" width="72" height="72" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-1" dy="3"/>
+<feGaussianBlur stdDeviation="5"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.2 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_103"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_103" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_0_103" x1="27.3732" y1="7" x2="37.1648" y2="58.969" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8FF280"/>
+<stop offset="1" stop-color="#5FB943"/>
+</linearGradient>
+</defs>
+</svg>
